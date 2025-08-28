@@ -1,52 +1,45 @@
-# 🔧 Predictive Maintenance using Sensor Data (CMAPSS FD001)
+🔧 Predictive Maintenance using Sensor Data
+📌 Problem Statement
 
-Predict unplanned machine failures in advance using NASA's CMAPSS turbofan engine dataset. This project includes **EDA**, **feature engineering**, **machine learning modeling**, and an **interactive Streamlit dashboard** for real-time predictions.
+Unplanned machine failures in industrial settings lead to significant downtime and financial loss.
+This project predicts the remaining useful life (RUL) of engines using sensor data from NASA’s Turbofan Engine Degradation (CMAPSS) dataset, allowing proactive maintenance.
 
----
+🚀 Approach
 
-## 📌 Problem Statement
-Industrial machines often face unplanned failures, causing downtime and losses. This project predicts machine failure cycles in advance to help industries schedule maintenance proactively and reduce downtime.
+Data Understanding & EDA
 
----
+Explored sensor time-series data for patterns, correlations, and anomalies.
 
-## 🚀 Approach
-1. **Exploratory Data Analysis (EDA)** on sensor time-series data.  
-2. **Feature Engineering**: Rolling averages, variance, trends, and statistical features.  
-3. **Modeling**: Trained a Random Forest classifier → **87% accuracy**.  
-4. **Deployment**: Interactive Streamlit dashboard for real-time predictions.
+Visualized engine degradation trends over cycles using Matplotlib & Seaborn.
 
----
+Feature Engineering
 
-## 📊 Results
-- Predict failures up to **10 cycles in advance**.  
-- Potential to reduce downtime by **~15%**.  
+Created rolling averages, standard deviations, and trend-based features.
 
----
+Scaled and normalized data for improved model performance.
 
-## 🛠️ Tech Stack
-- Python  
-- Pandas, NumPy  
-- Scikit-learn, Joblib  
-- Matplotlib, Seaborn  
-- Streamlit  
+Machine Learning Models
 
----
+Random Forest Classifier → 87% accuracy.
 
-## 🚀 Quickstart
-```bash
-git clone https://github.com/<your-username>/predictive-maintenance.git
-cd predictive-maintenance
-pip install -r requirements.txt
+Gradient Boosting → handled nonlinear relationships effectively.
 
-# Add raw CMAPSS files to data/raw/:
-# train_FD001.txt, test_FD001.txt, RUL_FD001.txt
+Logistic Regression → baseline performance.
 
-# Train model
-python -m src.train
+Model Evaluation
 
-# Evaluate model
-python -m src.evaluate
+Used precision, recall, F1-score, and confusion matrix.
 
-# Run Streamlit app
-streamlit run app/app.py
+Validated early failure prediction up to 10 cycles in advance.
 
+Deployment
+
+Built an interactive Streamlit dashboard for real-time engine health monitoring.
+
+Users can input sensor readings and get predicted RUL with visual indicators.
+
+📊 Results
+
+Early detection of failures helps reduce industrial downtime by ~15%.
+
+Interactive visualization helps engineers monitor engines and schedule maintenance proactively.
